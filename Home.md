@@ -10,13 +10,13 @@ JetFuelExecute takes care of all message and type conversions. JetFuelExecute us
 To run JetFuelExecute you need the following
 1. Amps broker version greater than 5.0.x.x
 2. Amps config for JetFuelExecute. This can be found in th gitHub project under /config/JETFUEL-Primary.xml
-3. JetFuelExecute jar. This can be found in th gitHub project under /releases/
-4. Server sample code. This can be found in th gitHub project under JetFuelExecute/src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteServer.java
-5. Client sample code. This can be found in th gitHub project under JetFuelExecute/src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteClient.java
+3. JetFuelExecute jar. This can be found in gitHub project under /releases/
+4. Server sample code. This can be found in gitHub project under JetFuelExecute/src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteServer.java
+5. Client sample code. This can be found in gitHub project under JetFuelExecute/src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteClient.java
 
 Steps to get sample running
 1. Start up amps server with the config under /config/JETFUEL-Primary.xml
-2. Create a project with these dependencies see JetFuelExecute/build.gradle
+2. Create a project in your favourite IDE with these dependencies see JetFuelExecute/build.gradle
 3. Add amps_client jar to your project from JetFuelExecute/libs/amps_client.jar
 4. Add JetFuelExecute jar to your project from JetFuelExecute/releases/JetFuelExecute-1.11.jar
 5. Copy Server code from /src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteServer.java
