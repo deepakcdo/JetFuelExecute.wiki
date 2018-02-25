@@ -16,15 +16,7 @@ To run JetFuelExecute you need the following
 
 Steps to get sample running
 1. Start up amps server with the config under /config/JETFUEL-Primary.xml
-2. Create a project with these dependencies
-      compile("com.fasterxml.jackson.core:jackson-core:2.6.0-rc2")
-      compile("com.fasterxml.jackson.core:jackson-databind:2.6.0-rc2")
-      compile(group: 'org.apache.logging.log4j', name: 'log4j-api', version: '2.1') { exclude group: '*' }
-      compile(group: 'org.apache.logging.log4j', name: 'log4j-core', version: '2.1') { exclude group: '*' }
-      compile(group: 'org.apache.logging.log4j', name: 'log4j-slf4j-impl', version: '2.1') { exclude group: '*' }
-      compile(group: 'org.apache.logging.log4j', name: 'log4j-jcl', version: '2.1') { exclude group: '*' }
-      compile(group: 'org.apache.logging.log4j', name: 'log4j-1.2-api', version: '2.1') { exclude group: '*' }
-      compile(group: 'org.slf4j', name: 'slf4j-api', version: '1.7.8') { exclude group: '*' }
+2. Create a project with these dependencies see JetFuelExecute/build.gradle
 3. Add amps_client jar to your project from JetFuelExecute/libs/amps_client.jar
 4. Add JetFuelExecute jar to your project from JetFuelExecute/releases/JetFuelExecute-1.11.jar
 5. Copy Server code from /src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteServer.java
