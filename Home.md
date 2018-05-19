@@ -10,7 +10,7 @@ JetFuelExecute takes care of all message and type conversions. JetFuelExecute us
 To run JetFuelExecute you need the following
 1. Amps broker version greater than 5.0.x.x
 2. Amps config for JetFuelExecute. This can be found in th gitHub project under /config/JETFUEL-Primary.xml
-3. JetFuelExecute jar. This can be found in gitHub project under /releases/
+3. JetFuelExecute jar. This can be found on the Release tab in the GitHub project
 4. Server sample code. This can be found in gitHub project under JetFuelExecute/src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteServer.java
 5. Client sample code. This can be found in gitHub project under JetFuelExecute/src/main/java/headfront/jetfuel/execute/example/JetFuelExecuteClient.java
 
